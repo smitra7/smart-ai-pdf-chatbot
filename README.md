@@ -157,7 +157,6 @@ You can customize the agent on the backend and frontend.
 - You can adjust the prompts in the `src/retrieval_graph/prompts.ts` file.
 - If you'd like to change the retrieval model, you can do so in the `src/shared/retrieval.ts` file by adding another retriever function that encapsulates the desired client for the vector store and then updating the `makeRetriever` function to return the new retriever.
 
-
 ### Frontend
 
 - You can modify the file upload restrictions in the `app/api/ingest` route.
